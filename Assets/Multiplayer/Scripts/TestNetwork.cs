@@ -41,7 +41,6 @@ public class TestNetwork : NetworkIdentity
     {
         _healthText.text = newValue.ToString();
     }
-
     private void Start()
     {
         playerMovement.Enable();
@@ -54,11 +53,11 @@ public class TestNetwork : NetworkIdentity
         if (changeColor.triggered)
             SetColor(_color);
 
-        //if (changeHealth.triggered)
-        //TakeDamage(10);
-
         if (changeHealth.triggered)
-            SetHealth(_localHealth - 10);
+        TakeDamage(10);
+
+        //if (changeHealth.triggered)
+            //SetHealth(_localHealth - 10);
 
     }
 
