@@ -51,8 +51,7 @@ public class PlayerMovementX : NetworkIdentity
         if (!isOwner) return;
 
         if (Input.GetKeyDown(KeyCode.Space))
-            _rb.AddForce(Vector3.up * _jumpForce, ForceMode.Impulse);
-
+            _jumpPressed = true;
     }
 
     private void FixedUpdate()
@@ -94,6 +93,10 @@ public class PlayerMovementX : NetworkIdentity
             _rb.MoveRotation(nextRot);
         }
 
-            
+        if (_jumpPressed)
+        {
+            _rb.AddForce(Vector3.up * _jumpForce, ForceMode.Impulse);
+            _jumpPressed = false;
         }
     }
+}

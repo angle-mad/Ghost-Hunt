@@ -1,0 +1,20 @@
+{
+  "name": "dev.purrnet.ui",
+  "version": "1.7.0",
+  "author": {
+    "name": "PurrNet Team",
+    "url": "https://purrnet.dev/"
+  },
+  "description": "PurrNet UI",
+  "displayName": "PurrUI",
+  "documentationUrl": "https://purrnet.gitbook.io/",
+  "hideInEditor": false,
+  "keywords": [
+    "purrnet",
+    "networking",
+    "multiplayer"
+  ],
+  "dependencies": {
+    "com.unity.ugui": "1.0.0"
+  }
+}

@@ -1,0 +1,443 @@
+## [1.3.6](https://github.com/PurrNet/PurrServices/compare/v1.3.5...v1.3.6) (2026-12-01)
+
+
+### Bug Fixes
+
+* add workflows to ensure editor compatibility ([86437fb](https://github.com/PurrNet/PurrServices/commit/86437fb4fb3f14cca2df968ab70c032a3170ad85))
+
+## [1.3.6-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.3.5...v1.3.6-beta.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* add workflows to ensure editor compatibility ([86437fb](https://github.com/PurrNet/PurrServices/commit/86437fb4fb3f14cca2df968ab70c032a3170ad85))
+
+## [1.3.5](https://github.com/PurrNet/PurrServices/compare/v1.3.4...v1.3.5) (2026-11-30)
+
+
+### Bug Fixes
+
+* bump PR version ([76d6c06](https://github.com/PurrNet/PurrServices/commit/76d6c0648beb6d447db306e713c1f9e412a7bbec))
+
+## [1.3.5-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.3.4...v1.3.5-beta.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* bump PR version ([76d6c06](https://github.com/PurrNet/PurrServices/commit/76d6c0648beb6d447db306e713c1f9e412a7bbec))
+
+## [1.3.4](https://github.com/PurrNet/PurrServices/compare/v1.3.3...v1.3.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* improve sync and remove obsolete code ([cfcc0b8](https://github.com/PurrNet/PurrServices/commit/cfcc0b8d0be91b9ced3f1af489bb03a4cbfe75bb))
+
+## [1.3.4-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.3.3...v1.3.4-beta.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* improve sync and remove obsolete code ([cfcc0b8](https://github.com/PurrNet/PurrServices/commit/cfcc0b8d0be91b9ced3f1af489bb03a4cbfe75bb))
+
+## [1.3.3](https://github.com/PurrNet/PurrServices/compare/v1.3.2...v1.3.3) (2026-11-29)
+
+
+### Bug Fixes
+
+* sync purrdiction ([3d37e4a](https://github.com/PurrNet/PurrServices/commit/3d37e4a9328b256dc4e8b2c42f26cdb12c87b3ed))
+
+## [1.3.3-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.3.2...v1.3.3-beta.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* sync purrdiction ([3d37e4a](https://github.com/PurrNet/PurrServices/commit/3d37e4a9328b256dc4e8b2c42f26cdb12c87b3ed))
+
+## [1.3.2](https://github.com/PurrNet/PurrServices/compare/v1.3.1...v1.3.2) (2026-11-29)
+
+
+### Bug Fixes
+
+* sync with backend patches ([3d6a030](https://github.com/PurrNet/PurrServices/commit/3d6a03003b270b0ad827e1de482b78ceb774f3c5))
+
+## [1.3.2-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.3.1...v1.3.2-beta.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* sync with backend patches ([3d6a030](https://github.com/PurrNet/PurrServices/commit/3d6a03003b270b0ad827e1de482b78ceb774f3c5))
+
+## [1.3.1](https://github.com/PurrNet/PurrServices/compare/v1.3.0...v1.3.1) (2026-11-27)
+
+
+### Bug Fixes
+
+* GetInstanceID unity editor shit ([6debe99](https://github.com/PurrNet/PurrServices/commit/6debe993466c5a7502d18bb2cef9326a21bf79e6))
+
+## [1.3.1-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.3.0...v1.3.1-beta.1) (2026-11-27)
+
+
+### Bug Fixes
+
+* GetInstanceID unity editor shit ([6debe99](https://github.com/PurrNet/PurrServices/commit/6debe993466c5a7502d18bb2cef9326a21bf79e6))
+
+# [1.3.0](https://github.com/PurrNet/PurrServices/compare/v1.2.1...v1.3.0) (2026-11-27)
+
+
+### Bug Fixes
+
+* migrate purrnet match service ([a28e3c8](https://github.com/PurrNet/PurrServices/commit/a28e3c863c4423a54d72d2355e1f20378712da77))
+* sync with PurrServices ([95a6f66](https://github.com/PurrNet/PurrServices/commit/95a6f6693df237cacc972f94be58f25aa2d76565))
+* undo steam unauth thing; bad move ([3f7f290](https://github.com/PurrNet/PurrServices/commit/3f7f290f05ee8cabb99cec4a28f58cfece9dbd79))
+
+
+### Features
+
+* add competitive matchmaking SDK ([23af6cf](https://github.com/PurrNet/PurrServices/commit/23af6cf73a128402152e4e4296a9ea30074a03d3))
+* casual and competitive matchmaking queue types ([b528313](https://github.com/PurrNet/PurrServices/commit/b5283131e3ea87c242be42c64b0ee644791c87a2))
+* matchmaking matches with any number of teams ([1a18920](https://github.com/PurrNet/PurrServices/commit/1a189208330527d223460bcabdc7ef7900eef4bf))
+* matchmaking queue aliases for redirected queue IDs ([0095a6c](https://github.com/PurrNet/PurrServices/commit/0095a6c4ec8b7b72e32fe5f04257dad8dc5a69de))
+* relaxing latency limit settings for matchmaking queues ([ca8d16e](https://github.com/PurrNet/PurrServices/commit/ca8d16e2f7f0f90cc40f03c8042377953a808aa9))
+
+
+### Performance Improvements
+
+* optimize packing ([5fcfe41](https://github.com/PurrNet/PurrServices/commit/5fcfe417c02a799de1ed82d7b2e7e8d7a3a33199))
+
+# [1.3.0-beta.8](https://github.com/PurrNet/PurrServices/compare/v1.3.0-beta.7...v1.3.0-beta.8) (2026-11-27)
+
+
+### Bug Fixes
+
+* sync with PurrServices ([95a6f66](https://github.com/PurrNet/PurrServices/commit/95a6f6693df237cacc972f94be58f25aa2d76565))
+
+# [1.3.0-beta.7](https://github.com/PurrNet/PurrServices/compare/v1.3.0-beta.6...v1.3.0-beta.7) (2026-11-26)
+
+
+### Performance Improvements
+
+* optimize packing ([5fcfe41](https://github.com/PurrNet/PurrServices/commit/5fcfe417c02a799de1ed82d7b2e7e8d7a3a33199))
+
+# [1.3.0-beta.6](https://github.com/PurrNet/PurrServices/compare/v1.3.0-beta.5...v1.3.0-beta.6) (2026-11-25)
+
+
+### Bug Fixes
+
+* migrate purrnet match service ([a28e3c8](https://github.com/PurrNet/PurrServices/commit/a28e3c863c4423a54d72d2355e1f20378712da77))
+
+# [1.3.0-beta.5](https://github.com/PurrNet/PurrServices/compare/v1.3.0-beta.4...v1.3.0-beta.5) (2026-11-11)
+
+
+### Features
+
+* matchmaking queue aliases for redirected queue IDs ([0095a6c](https://github.com/PurrNet/PurrServices/commit/0095a6c4ec8b7b72e32fe5f04257dad8dc5a69de))
+
+# [1.3.0-beta.4](https://github.com/PurrNet/PurrServices/compare/v1.3.0-beta.3...v1.3.0-beta.4) (2026-11-11)
+
+
+### Features
+
+* relaxing latency limit settings for matchmaking queues ([ca8d16e](https://github.com/PurrNet/PurrServices/commit/ca8d16e2f7f0f90cc40f03c8042377953a808aa9))
+
+# [1.3.0-beta.3](https://github.com/PurrNet/PurrServices/compare/v1.3.0-beta.2...v1.3.0-beta.3) (2026-11-11)
+
+
+### Features
+
+* matchmaking matches with any number of teams ([1a18920](https://github.com/PurrNet/PurrServices/commit/1a189208330527d223460bcabdc7ef7900eef4bf))
+
+# [1.3.0-beta.2](https://github.com/PurrNet/PurrServices/compare/v1.3.0-beta.1...v1.3.0-beta.2) (2026-11-11)
+
+
+### Features
+
+* casual and competitive matchmaking queue types ([b528313](https://github.com/PurrNet/PurrServices/commit/b5283131e3ea87c242be42c64b0ee644791c87a2))
+
+# [1.3.0-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.2.2-beta.1...v1.3.0-beta.1) (2026-10-30)
+
+
+### Features
+
+* add competitive matchmaking SDK ([23af6cf](https://github.com/PurrNet/PurrServices/commit/23af6cf73a128402152e4e4296a9ea30074a03d3))
+
+## 1.3.0 (unreleased)
+
+- Add the player-authenticated matchmaking SDK, party tickets, ready checks, ratings and admission verification.
+- Queues are `casual` or `competitive` (`MatchmakingModes`): casual matches have no ready check, ratings or required result, may be one group instead of two teams, and may start short of full. `MatchmakingQueue.regions` lists what to measure (the relay's regions for player-hosted queues).
+- Add a separate runtime-configured trusted server client for allocation leases, results and failed-game recovery.
+- Add cancellable, finite-timeout HTTP requests, Retry-After parsing, and captured session contexts for race-safe cleanup.
+
+## [1.2.2-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.2.1...v1.2.2-beta.1) (2026-09-24)
+
+### Bug Fixes
+
+* undo steam unauth thing; bad move ([3f7f290](https://github.com/PurrNet/PurrServices/commit/3f7f290f05ee8cabb99cec4a28f58cfece9dbd79))
+
+## [1.2.1](https://github.com/PurrNet/PurrServices/compare/v1.2.0...v1.2.1) (2026-09-24)
+
+
+### Bug Fixes
+
+* allow 'unauthenticated' steam login ([6ed37f3](https://github.com/PurrNet/PurrServices/commit/6ed37f37b40ee827928b825a24276c1cee119d32))
+
+## [1.2.1-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.2.0...v1.2.1-beta.1) (2026-09-24)
+
+
+### Bug Fixes
+
+* allow 'unauthenticated' steam login ([6ed37f3](https://github.com/PurrNet/PurrServices/commit/6ed37f37b40ee827928b825a24276c1cee119d32))
+
+# [1.2.0](https://github.com/PurrNet/PurrServices/compare/v1.1.4...v1.2.0) (2026-09-24)
+
+
+### Features
+
+* steam auth ([efe65de](https://github.com/PurrNet/PurrServices/commit/efe65ded90119bbcc8b709e0d55eaffd0c07c63c))
+
+# [1.2.0-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.1.4...v1.2.0-beta.1) (2026-09-24)
+
+
+### Features
+
+* steam auth ([efe65de](https://github.com/PurrNet/PurrServices/commit/efe65ded90119bbcc8b709e0d55eaffd0c07c63c))
+
+## [1.1.4](https://github.com/PurrNet/PurrServices/compare/v1.1.3...v1.1.4) (2026-09-23)
+
+
+### Bug Fixes
+
+* allow to Unlink projects ([2048a4d](https://github.com/PurrNet/PurrServices/commit/2048a4d6698d9b537c7c818bfd779dc674b02ff8))
+* reconnect immediately on server drain and retry for around 3 minutes ([aa8bb8d](https://github.com/PurrNet/PurrServices/commit/aa8bb8d87287f21d5479514ebbb9e5226428d679))
+
+## [1.1.4-beta.2](https://github.com/PurrNet/PurrServices/compare/v1.1.4-beta.1...v1.1.4-beta.2) (2026-09-23)
+
+
+### Bug Fixes
+
+* allow to Unlink projects ([2048a4d](https://github.com/PurrNet/PurrServices/commit/2048a4d6698d9b537c7c818bfd779dc674b02ff8))
+
+## [1.1.4-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.1.3...v1.1.4-beta.1) (2026-09-23)
+
+
+### Bug Fixes
+
+* reconnect immediately on server drain and retry for around 3 minutes ([aa8bb8d](https://github.com/PurrNet/PurrServices/commit/aa8bb8d87287f21d5479514ebbb9e5226428d679))
+
+## [1.1.3](https://github.com/PurrNet/PurrServices/compare/v1.1.2...v1.1.3) (2026-09-21)
+
+
+### Bug Fixes
+
+* improvements to persisted data quit ([618f46d](https://github.com/PurrNet/PurrServices/commit/618f46dc777f018f2b5755afeabbff6ce739de1f))
+* Send timing issue ([cee0dee](https://github.com/PurrNet/PurrServices/commit/cee0dee53d0254f10e2112ca9c3901d5808f6974))
+
+## [1.1.3-beta.2](https://github.com/PurrNet/PurrServices/compare/v1.1.3-beta.1...v1.1.3-beta.2) (2026-09-09)
+
+
+### Bug Fixes
+
+* Send timing issue ([cee0dee](https://github.com/PurrNet/PurrServices/commit/cee0dee53d0254f10e2112ca9c3901d5808f6974))
+
+## [1.1.3-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.1.2...v1.1.3-beta.1) (2026-09-08)
+
+
+### Bug Fixes
+
+* improvements to persisted data quit ([618f46d](https://github.com/PurrNet/PurrServices/commit/618f46dc777f018f2b5755afeabbff6ce739de1f))
+
+## [1.1.2](https://github.com/PurrNet/PurrServices/compare/v1.1.1...v1.1.2) (2026-08-27)
+
+
+### Bug Fixes
+
+* Create & Link ([b5b5345](https://github.com/PurrNet/PurrServices/commit/b5b5345c85ff665a116ffe698d14e2099d512f41))
+* remove edgegap service ([ea16409](https://github.com/PurrNet/PurrServices/commit/ea164097348d4209cf72a496e13cbec1fe3c0074))
+
+## [1.1.2-beta.2](https://github.com/PurrNet/PurrServices/compare/v1.1.2-beta.1...v1.1.2-beta.2) (2026-08-27)
+
+
+### Bug Fixes
+
+* remove edgegap service ([ea16409](https://github.com/PurrNet/PurrServices/commit/ea164097348d4209cf72a496e13cbec1fe3c0074))
+
+## [1.1.2-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.1.1...v1.1.2-beta.1) (2026-08-02)
+
+
+### Bug Fixes
+
+* Create & Link ([b5b5345](https://github.com/PurrNet/PurrServices/commit/b5b5345c85ff665a116ffe698d14e2099d512f41))
+
+## [1.1.1](https://github.com/PurrNet/PurrServices/compare/v1.1.0...v1.1.1) (2026-08-02)
+
+
+### Bug Fixes
+
+* expose public API ([828566b](https://github.com/PurrNet/PurrServices/commit/828566b716be4a18dbc8aabc181610fbac420e45))
+
+## [1.1.1-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.1.0...v1.1.1-beta.1) (2026-08-02)
+
+
+### Bug Fixes
+
+* expose public API ([828566b](https://github.com/PurrNet/PurrServices/commit/828566b716be4a18dbc8aabc181610fbac420e45))
+
+# [1.1.0](https://github.com/PurrNet/PurrServices/compare/v1.0.0...v1.1.0) (2026-08-02)
+
+
+### Bug Fixes
+
+* remove free tier; ease creation of project ([04c7101](https://github.com/PurrNet/PurrServices/commit/04c71014fecd953d464c0f003fcc8393bc5c49af))
+* simpler configs ([f7ac65e](https://github.com/PurrNet/PurrServices/commit/f7ac65ef58ba9e3480a4af331cca71284ed9604b))
+
+
+### Features
+
+* create project from window ([79e2198](https://github.com/PurrNet/PurrServices/commit/79e21988ea001ccb4478ab0acd1bab2bc13c3bef))
+
+# [1.1.0-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.0.1-beta.2...v1.1.0-beta.1) (2026-07-31)
+
+
+### Features
+
+* create project from window ([79e2198](https://github.com/PurrNet/PurrServices/commit/79e21988ea001ccb4478ab0acd1bab2bc13c3bef))
+
+## [1.0.1-beta.2](https://github.com/PurrNet/PurrServices/compare/v1.0.1-beta.1...v1.0.1-beta.2) (2026-07-31)
+
+
+### Bug Fixes
+
+* remove free tier; ease creation of project ([04c7101](https://github.com/PurrNet/PurrServices/commit/04c71014fecd953d464c0f003fcc8393bc5c49af))
+
+## [1.0.1-beta.1](https://github.com/PurrNet/PurrServices/compare/v1.0.0...v1.0.1-beta.1) (2026-07-30)
+
+
+### Bug Fixes
+
+* simpler configs ([f7ac65e](https://github.com/PurrNet/PurrServices/commit/f7ac65ef58ba9e3480a4af331cca71284ed9604b))
+
+# 1.0.0 (2026-07-30)
+
+
+### Bug Fixes
+
+* Added a bunch of safety features ([4088fb0](https://github.com/PurrNet/PurrServices/commit/4088fb0a79bcd237f739ff773faf5828822e28a4))
+* editor specific cookie scope ([bd59e9c](https://github.com/PurrNet/PurrServices/commit/bd59e9c5cdc477493bcd2fce44527b019dc41a68))
+* granular updates instead of sending the ENTIRE state every time ([61d242b](https://github.com/PurrNet/PurrServices/commit/61d242b86088d7b9848febce4c0b0fbcfbb742d3))
+* handle null data array in HandleData method ([eec481d](https://github.com/PurrNet/PurrServices/commit/eec481d064e4c77bf0f8c96fd75d8f61ddacdd17))
+* Improved handling with version control ([33032ba](https://github.com/PurrNet/PurrServices/commit/33032bacc7a2aa040921e3066867afcf193ab80b))
+* instead of lobby state, have a "isJoinabled" boolean ([c98e3d7](https://github.com/PurrNet/PurrServices/commit/c98e3d74835b5d1f085445c0141c94414abeacda))
+* Less intrusive config location ([ca13a94](https://github.com/PurrNet/PurrServices/commit/ca13a9403a708e46a5580c9f19638cc60602c01c))
+* lobby search ([481eecf](https://github.com/PurrNet/PurrServices/commit/481eecf728af9df971a5580f8067370b86739b05))
+* PurrServices API integration and editor setup ([cbf6525](https://github.com/PurrNet/PurrServices/commit/cbf6525a2460b3220b37c260f80b64ca1d35c927))
+* remove rogue meta file ([2142fe8](https://github.com/PurrNet/PurrServices/commit/2142fe8932d344fb89476861eeeda2a8c3557c01))
+* Telemetry setup with application constants ([df635f3](https://github.com/PurrNet/PurrServices/commit/df635f376ddf9385494b6da4414537cd78ad514d))
+* Unified project linking ([a0954d4](https://github.com/PurrNet/PurrServices/commit/a0954d44093248d21d97cee7d0738e0c6d20e9bd))
+
+
+### Features
+
+* better lobby searching ([afee874](https://github.com/PurrNet/PurrServices/commit/afee87409128a257a056b04bd18fca6fc38eccd9))
+* PurrTelemetry ([7230866](https://github.com/PurrNet/PurrServices/commit/723086628cb7724ae9448e7aa1b6de8fc3ca9f54))
+
+# [1.0.0-beta.16](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.15...v1.0.0-beta.16) (2026-07-30)
+
+
+### Bug Fixes
+
+* remove rogue meta file ([2142fe8](https://github.com/PurrNet/PurrServices/commit/2142fe8932d344fb89476861eeeda2a8c3557c01))
+
+# [1.0.0-beta.14](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.13...v1.0.0-beta.14) (2026-05-15)
+
+
+### Bug Fixes
+
+* Unified project linking ([a0954d4](https://github.com/PurrNet/PurrServices/commit/a0954d44093248d21d97cee7d0738e0c6d20e9bd))
+
+# [1.0.0-beta.13](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.12...v1.0.0-beta.13) (2026-04-25)
+
+
+### Bug Fixes
+
+* Telemetry setup with application constants ([df635f3](https://github.com/PurrNet/PurrServices/commit/df635f376ddf9385494b6da4414537cd78ad514d))
+
+# [1.0.0-beta.12](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.11...v1.0.0-beta.12) (2026-04-25)
+
+
+### Bug Fixes
+
+* Added a bunch of safety features ([4088fb0](https://github.com/PurrNet/PurrServices/commit/4088fb0a79bcd237f739ff773faf5828822e28a4))
+
+# [1.0.0-beta.11](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.10...v1.0.0-beta.11) (2026-04-25)
+
+
+### Bug Fixes
+
+* Less intrusive config location ([ca13a94](https://github.com/PurrNet/PurrServices/commit/ca13a9403a708e46a5580c9f19638cc60602c01c))
+
+# [1.0.0-beta.10](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.9...v1.0.0-beta.10) (2026-04-25)
+
+
+### Bug Fixes
+
+* Improved handling with version control ([33032ba](https://github.com/PurrNet/PurrServices/commit/33032bacc7a2aa040921e3066867afcf193ab80b))
+
+# [1.0.0-beta.9](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.8...v1.0.0-beta.9) (2026-04-25)
+
+
+### Features
+
+* PurrTelemetry ([7230866](https://github.com/PurrNet/PurrServices/commit/723086628cb7724ae9448e7aa1b6de8fc3ca9f54))
+
+# [1.0.0-beta.8](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.7...v1.0.0-beta.8) (2026-04-13)
+
+
+# [1.0.0-beta.7](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.6...v1.0.0-beta.7) (2026-04-10)
+
+
+### Bug Fixes
+
+* handle null data array in HandleData method ([eec481d](https://github.com/PurrNet/PurrServices/commit/eec481d064e4c77bf0f8c96fd75d8f61ddacdd17))
+
+
+# [1.0.0-beta.6](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.5...v1.0.0-beta.6) (2026-03-18)
+
+
+### Features
+
+* better lobby searching ([afee874](https://github.com/PurrNet/PurrServices/commit/afee87409128a257a056b04bd18fca6fc38eccd9))
+
+# [1.0.0-beta.5](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.4...v1.0.0-beta.5) (2026-03-12)
+
+
+### Bug Fixes
+
+* instead of lobby state, have a "isJoinabled" boolean ([c98e3d7](https://github.com/PurrNet/PurrServices/commit/c98e3d74835b5d1f085445c0141c94414abeacda))
+
+# [1.0.0-beta.4](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.3...v1.0.0-beta.4) (2026-03-11)
+
+
+### Bug Fixes
+
+* lobby search ([481eecf](https://github.com/PurrNet/PurrServices/commit/481eecf728af9df971a5580f8067370b86739b05))
+
+# [1.0.0-beta.3](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.2...v1.0.0-beta.3) (2026-03-11)
+
+
+### Bug Fixes
+
+* editor specific cookie scope ([bd59e9c](https://github.com/PurrNet/PurrServices/commit/bd59e9c5cdc477493bcd2fce44527b019dc41a68))
+
+# [1.0.0-beta.2](https://github.com/PurrNet/PurrServices/compare/v1.0.0-beta.1...v1.0.0-beta.2) (2026-03-09)
+
+
+### Bug Fixes
+
+* granular updates instead of sending the ENTIRE state every time ([61d242b](https://github.com/PurrNet/PurrServices/commit/61d242b86088d7b9848febce4c0b0fbcfbb742d3))
+
+# 1.0.0-beta.1 (2026-03-06)
+
+
+### Bug Fixes
+
+* PurrServices API integration and editor setup ([cbf6525](https://github.com/PurrNet/PurrServices/commit/cbf6525a2460b3220b37c260f80b64ca1d35c927))
