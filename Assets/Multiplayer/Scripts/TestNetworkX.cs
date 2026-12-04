@@ -9,8 +9,7 @@ public class TestNetworkX : NetworkIdentity
 {
     [SerializeField] private TMP_Text _healthText;
     [SerializeField] private SyncVar<int> _health = new(100, ownerAuth: true);
-    [SerializeField] private CinemachineCamera CameraObject;
-
+ 
     private void Awake()
     {
         _health.onChanged += OnChanged;
@@ -22,13 +21,19 @@ public class TestNetworkX : NetworkIdentity
 
         if (isOwner)
         {
-            CameraObject.transform.SetParent(null); // detach so it doesn't ride on the cube
-            CameraObject.gameObject.SetActive(true);
+            GameObject LoadingCanvas = GameObject.FindWithTag("LoadingCanvas");
+            if (LoadingCanvas != null)
+            {
+                LoadingCanvas.SetActive(false);
+            }
+
+            CinemachineCamera PlayerCamera = FindFirstObjectByType<CinemachineCamera>();
+            if (PlayerCamera != null)
+            {
+                PlayerCamera.Follow = transform;
+            }
+
             Cursor.lockState = CursorLockMode.Locked;
-        }
-        else
-        {
-            CameraObject.gameObject.SetActive(false);
         }
 
         enabled = isOwner;
@@ -38,9 +43,6 @@ public class TestNetworkX : NetworkIdentity
     {
         base.OnDestroy();
         _health.onChanged -= OnChanged;
-
-        // the detached camera won't be destroyed with the cube, so clean it up
-        if (CameraObject != null) Destroy(CameraObject.gameObject);
     }
 
     private void OnChanged(int newValue)
