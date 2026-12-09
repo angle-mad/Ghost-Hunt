@@ -6,6 +6,8 @@ TagManager:
   tags:
   - LoadingCanvas
   - PlayerCamera
+  - Floor
+  - Wall
   layers:
   - Default
   - TransparentFX

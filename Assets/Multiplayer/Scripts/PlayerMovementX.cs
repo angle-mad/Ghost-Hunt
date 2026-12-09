@@ -9,11 +9,13 @@ public class PlayerMovementX : NetworkIdentity
     [SerializeField] private float _turnSpeed = 10f;
     [SerializeField] private bool _capFps = true;
     [SerializeField] private int _targetFps = 60;
+    [SerializeField] private int _jumps = 2;
 
     private Rigidbody _rb;
     private Transform _cam;
     private bool _jumpPressed;
     private bool _onGround;
+
 
     private void Awake()
     {
@@ -25,6 +27,7 @@ public class PlayerMovementX : NetworkIdentity
             QualitySettings.vSyncCount = 0;
             Application.targetFrameRate = _targetFps;
         }
+        print(_jumps);
     }
 
     protected override void OnSpawned()
@@ -50,8 +53,13 @@ public class PlayerMovementX : NetworkIdentity
     {
         if (!isOwner) return;
 
-        if (Input.GetKeyDown(KeyCode.Space))
+        if (Input.GetKeyDown(KeyCode.Space) && _jumps > 0)
+        {
             _jumpPressed = true;
+            _jumps -= 1;
+            print(_jumps);
+        }
+
     }
 
     private void FixedUpdate()
@@ -97,6 +105,19 @@ public class PlayerMovementX : NetworkIdentity
         {
             _rb.AddForce(Vector3.up * _jumpForce, ForceMode.Impulse);
             _jumpPressed = false;
+        
         }
+    }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Floor"))
+        {
+            _jumps = 2;
+            print(_jumps);
+        }
+
+
+
     }
 }

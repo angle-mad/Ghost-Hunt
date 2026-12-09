@@ -665,7 +665,7 @@ GameObject:
   - component: {fileID: -5648429063935582853}
   m_Layer: 0
   m_Name: LittleGhost_1
-  m_TagString: Untagged
+  m_TagString: Floor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -679,7 +679,7 @@ Transform:
   m_GameObject: {fileID: 5248759203108584940}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.66543, y: -1.24, z: -1.47745}
+  m_LocalPosition: {x: 0, y: -159, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -801,6 +801,7 @@ MonoBehaviour:
   _turnSpeed: 10
   _capFps: 1
   _targetFps: 60
+  _jumps: 1
 --- !u!114 &-24630705515965234
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -830,8 +831,6 @@ MonoBehaviour:
     _ownerAuth: 1
     _ownerOnly: 0
     _sendIntervalInSeconds: 0
-  CameraObject: {fileID: 0}
-  LoadingCanvas: {fileID: 7099788074796433982, guid: bcf10aff8ac20334db612a096d7376d7, type: 3}
 --- !u!114 &-5648429063935582853
 MonoBehaviour:
   m_ObjectHideFlags: 0

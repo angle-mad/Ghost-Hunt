@@ -1,21 +1,15 @@
 ﻿<Solution>
   <Project Path="PurrUI.Editor.csproj" />
-  <Project Path="PurrServices.Runtime.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="PurrNet.Lobby.csproj" />
   <Project Path="PurrNet.Lobby.Steam.csproj" />
   <Project Path="PurrUI.Runtime.csproj" />
-  <Project Path="PurrServices.Editor.csproj" />
   <Project Path="PurrNet.Lobby.PurrNet.csproj" />
-  <Project Path="PurrServices.Capture.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="ParrelSync.csproj" />
   <Project Path="PurrNet.Lobby.Steam.Editor.csproj" />
-  <Project Path="PurrServices.Matchmaking.Tests.csproj" />
   <Project Path="PurrNet.Lobby.Nakama.csproj" />
-  <Project Path="PurrServices.Capture.Tests.csproj" />
   <Project Path="PurrUI.HeroUI.Runtime.csproj" />
-  <Project Path="PurrServices.Capture.Editor.csproj" />
   <Project Path="PurrNet.Lobby.Tests.csproj" />
   <Project Path="PurrNet.Lobby.Editor.csproj" />
   <Project Path="PurrNet.Lobby.GenericProviders.csproj" />
