@@ -10,12 +10,11 @@ public class PlayerMovementX : NetworkIdentity
     [SerializeField] private bool _capFps = true;
     [SerializeField] private int _targetFps = 60;
     [SerializeField] private int _jumps = 2;
+    [SerializeField] private CanvasGroup PopupGroup;
 
     private Rigidbody _rb;
     private Transform _cam;
     private bool _jumpPressed;
-    private bool _onGround;
-
 
     private void Awake()
     {
@@ -34,6 +33,8 @@ public class PlayerMovementX : NetworkIdentity
     {
         base.OnSpawned();
 
+
+
         enabled = isOwner;
 
         if (_rb != null)
@@ -46,7 +47,10 @@ public class PlayerMovementX : NetworkIdentity
 
         CinemachineCamera cineCam = FindFirstObjectByType<CinemachineCamera>();
         if (cineCam != null)
-            cineCam.Target.TrackingTarget = transform;
+        {
+            cineCam.GetComponent<CinemachineInputAxisController>().enabled = false;
+
+        }
     }
 
     private void Update()
@@ -64,7 +68,7 @@ public class PlayerMovementX : NetworkIdentity
 
     private void FixedUpdate()
     {
-        if (!isOwner || _rb == null || _rb.isKinematic) return;
+        if (!isOwner || _rb == null || _rb.isKinematic || Cursor.lockState != CursorLockMode.Locked) return;
 
         if (_cam == null && Camera.main != null)
             _cam = Camera.main.transform;

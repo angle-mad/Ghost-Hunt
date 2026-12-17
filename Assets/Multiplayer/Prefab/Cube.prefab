@@ -589,6 +589,8 @@ MonoBehaviour:
   _turnSpeed: 10
   _capFps: 1
   _targetFps: 60
+  _jumps: 2
+  PopupGroup: {fileID: 0}
 --- !u!114 &-5835928668701506140
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -618,8 +620,8 @@ MonoBehaviour:
     _ownerAuth: 1
     _ownerOnly: 0
     _sendIntervalInSeconds: 0
-  CameraObject: {fileID: 8198558677571376823}
-  LoadingCanvas: {fileID: 0}
+  _controlsPopup: {fileID: 0}
+  Popup_group: {fileID: 0}
 --- !u!54 &4585284391150016280
 Rigidbody:
   m_ObjectHideFlags: 0

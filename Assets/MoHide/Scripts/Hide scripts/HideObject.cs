@@ -1,6 +1,7 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.EventSystems;
 
 namespace KeyMouse.MoHide
 {
@@ -36,7 +37,12 @@ namespace KeyMouse.MoHide
 
         #region Initializing
 
-        private void Start() => _rigidbody = GetComponent<Rigidbody>();
+        private void Start()
+        {
+           _rigidbody = GetComponent<Rigidbody>();
+           _rigidbody.constraints |= RigidbodyConstraints.FreezeRotation;
+
+        }
 
         public void InitializeHideObject(Transform cameraTransform, KeyCode freezeRotationKey)
         {
@@ -68,12 +74,6 @@ namespace KeyMouse.MoHide
             Vector3 moveDirection = forwardLook * verticalAxis + CameraTransform.right * horizontalAxis;
 
             Movement(moveDirection, verticalAxis, horizontalAxis);
-
-            // Stabilize object
-            if (Input.GetKey(KeyCode.LeftShift))
-            {
-                Stabilize();
-            }
         }
 
         private void Update()
@@ -96,42 +96,12 @@ namespace KeyMouse.MoHide
         #region Movement
         private void Movement(Vector3 moveDir, float vertical, float horizontal)
         {
-            //Movement
-            _rigidbody.AddForce(moveDir * Time.fixedDeltaTime * speed * 100);
+            Vector3 velocityDir = moveDir * speed;
 
-            //Rotation    
-            _rigidbody.AddTorque(-CameraTransform.forward * horizontal * rotationSpeed);
-            _rigidbody.AddTorque(CameraTransform.right * vertical * rotationSpeed);
+            velocityDir.y = _rigidbody.linearVelocity.y;
+            _rigidbody.linearVelocity = velocityDir;
         }
 
-
-        private void Stabilize()
-        {
-            Quaternion targetRotation = CameraTransform.rotation;
-
-            float kp = Mathf.Pow(6f * rotationSpeed, 2) * 0.25f;
-            float kd = 4.5f * rotationSpeed * rotationDamping;
-            float g = 1 / (1 + kd * Time.fixedDeltaTime + kp * Time.fixedDeltaTime * Time.fixedDeltaTime);
-            float ksg = kp * g;
-            float kdg = (kd + kp * Time.fixedDeltaTime) * g;
-
-            Quaternion q = targetRotation * Quaternion.Inverse(transform.rotation);
-            if (q.w < 0)
-            {
-                q.x *= -1;
-                q.y *= -1;
-                q.z *= -1;
-                q.w *= -1;
-            }
-
-            q.ToAngleAxis(out float angle, out Vector3 axis);
-            axis.Normalize();
-            axis *= Mathf.Deg2Rad;
-
-            Vector3 torque = ksg * axis * angle + -_rigidbody.angularVelocity * kdg;
-
-            _rigidbody.AddTorque(torque, ForceMode.Acceleration);
-        }
 
         private void Jump() => _rigidbody.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
 

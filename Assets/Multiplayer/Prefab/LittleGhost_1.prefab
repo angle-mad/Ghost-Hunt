@@ -663,6 +663,7 @@ GameObject:
   - component: {fileID: 3585109615190974613}
   - component: {fileID: -24630705515965234}
   - component: {fileID: -5648429063935582853}
+  - component: {fileID: 4681072182762164337}
   m_Layer: 0
   m_Name: LittleGhost_1
   m_TagString: Floor
@@ -802,6 +803,7 @@ MonoBehaviour:
   _capFps: 1
   _targetFps: 60
   _jumps: 1
+  PopupGroup: {fileID: 0}
 --- !u!114 &-24630705515965234
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -831,6 +833,8 @@ MonoBehaviour:
     _ownerAuth: 1
     _ownerOnly: 0
     _sendIntervalInSeconds: 0
+  _controlsPopup: {fileID: 0}
+  Popup_group: {fileID: 0}
 --- !u!114 &-5648429063935582853
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -865,6 +869,36 @@ MonoBehaviour:
   _ownerAuth: 1
   _interpolationTiming: 0
   _adaptiveSynchronization: 2
+--- !u!114 &4681072182762164337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5248759203108584940}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cb75528d3043af44bdfc713b6cc20d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KeyMouse.MoHide.HidingCharacter
+  currentObject: {fileID: 320947957706042733}
+  Character: {fileID: 5248759203108584940}
+  cameraHandler: {fileID: 0}
+  CameraTransform: {fileID: 0}
+  CameraDistance: 2.4
+  CameraHeight: 0.75
+  CameraSideDistance: 0.75
+  TransformationKey: 323
+  TransformationIntoPlayerKey: 113
+  freezeRotationKey: 102
+  TransformationDistance: 20
+  TransformationEffect: {fileID: 0}
+  transformationOffset: {x: 0, y: 0, z: 0}
+  transformationDuration: 0
+  selectionEffectMaterial: {fileID: 0}
+  OnTransform:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &5896548057482841699
 GameObject:
   m_ObjectHideFlags: 0

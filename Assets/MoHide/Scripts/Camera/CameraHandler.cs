@@ -43,7 +43,7 @@ public class CameraHandler : MonoBehaviour
     {
         _delta = Time.deltaTime;
         HandlePosition();
-        HandleRotation(); 
+        HandleRotation();
         Vector3 targetPosition = Vector3.Lerp(transform.position, Target.position, 1);
         transform.position = targetPosition;
     }
@@ -68,7 +68,7 @@ public class CameraHandler : MonoBehaviour
                 float maxDistance = targetZ * 0.01f;
                 float minDistance = float.NegativeInfinity;
 
-                targetZ = Mathf.Clamp((distanceToWall * -1 ) + 0.3f, minDistance, maxDistance);
+                targetZ = Mathf.Clamp((distanceToWall * -1) + 0.3f, minDistance, maxDistance);
                 targetX = ((targetZ * -1) / dist) * targetX; // Change camera x position if it touches a wall
 
                 pivotSpeed = pivotSpeed * 10; // To make camera faster change position when it's in a wall

@@ -8,7 +8,7 @@ public class anim_clip_offset : MonoBehaviour
     private Animator animator;
    
     // Start is called before the first frame update
-    void Awake()
+    void Start()
     {
         animator = GetComponent<Animator>();
         Play_Animationclip_offset();

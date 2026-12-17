@@ -35,7 +35,15 @@ public class CountDown : MonoBehaviour
             Number.sprite = numberSprites[i];
             yield return new WaitForSeconds(1);
         }
-        enemySpawn.SpawnEnemy();//Spawn enemy when time is over
-        gameObject.SetActive(false);//Turn off count down when time is over
+
+        if (enemySpawn != null)
+        {
+           // enemySpawn.SpawnEnemy();//Spawn enemy when time is over
+            gameObject.SetActive(false);//Turn off count down when time is over
+        }
+        else
+        {
+            print("why");
+        }
     }
 }
