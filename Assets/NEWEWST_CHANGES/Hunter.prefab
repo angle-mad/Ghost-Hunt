@@ -361,6 +361,7 @@ GameObject:
   - component: {fileID: 4818096876107436248}
   - component: {fileID: 3407198056865715981}
   - component: {fileID: 5532121145116264453}
+  - component: {fileID: -4560322518152607110}
   m_Layer: 2
   m_Name: Hunter
   m_TagString: Player
@@ -513,8 +514,49 @@ MonoBehaviour:
   cameraHandler: {fileID: 0}
   CameraTransform: {fileID: 5944057119890680830}
   CameraDistance: 2.4
-  CameraHeight: 0.75
-  CameraSideDistance: 0.75
+  CameraHeight: 0
+  CameraSideDistance: 0
+--- !u!114 &-4560322518152607110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1859058091167709893}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5252e4006b7bb5428105547e940edc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Multiplayer_Network
+  _networkRules: {fileID: 0}
+  _visitiblityRules: {fileID: 0}
+  _isSetup: 0
+  _prefabId: -2147483648
+  _hasPrefabScope: 0
+  _prefabScope: 0
+  _componentIndex: -2147483648
+  _shouldBePooled: 0
+  _parent: {fileID: 0}
+  _invertedPathToNearestParent: 
+  _directChildren: []
+  _healthText: {fileID: 0}
+  hidingCharacter: {fileID: 0}
+  hunterScript: {fileID: 5532121145116264453}
+  cameraHandler: {fileID: 0}
+  cameraHolder: {fileID: 2334155298053384676}
+  Playerbody: {fileID: 4268234322750975652}
+  _isDead:
+    _value: 0
+    _ownerAuth: 0
+    _ownerOnly: 0
+    _sendIntervalInSeconds: 0
+  _health:
+    _value: 100
+    _ownerAuth: 0
+    _ownerOnly: 0
+    _sendIntervalInSeconds: 0
+  _controlsPopup: {fileID: 0}
+  Popup_group: {fileID: 0}
 --- !u!1 &2206836655995204872
 GameObject:
   m_ObjectHideFlags: 0
