@@ -2,21 +2,26 @@
 <img width="898" height="588" alt="Screenshot 2026-12-17 195207" src="https://github.com/user-attachments/assets/e85e0cf2-6849-4dcf-81bd-5fc70dd06820" />
 
 ## Description
-The idea for this game was that 
+The idea for this game was to make a prop hunt style game in a haunted house setting. I mostly focused on the gameplay and multiplayer aspects of the game so the props and map, hunter model aren't really according to theme. The main menu, buttons, and ghost/hider models are on theme. 
 
 ## Controls
 <img width="1024" height="384" alt="Group 1 (1)" src="https://github.com/user-attachments/assets/14ab0714-22bb-4a56-8ffb-fc7678301a9e" />
 
-
 ## Main Menu
 <img width="1908" height="1042" alt="image" src="https://github.com/user-attachments/assets/e4262f45-85fb-427c-a3a2-3652f0ace0ea" />
 
+## UI Explanation
+
+Quit
 <img width="1908" height="1042" alt="image" src="https://github.com/user-attachments/assets/c29a3ba5-cf4f-466e-963e-5c5eb63fb048" />
-<img width="1908" height="1042" alt="image" src="https://github.com/user-attachments/assets/6709d9c3-638a-41ae-8117-939e7477efa3" />
 <img width="1910" height="1044" alt="image" src="https://github.com/user-attachments/assets/2547efa9-5e0d-4cae-b6dc-ee748978088f" />
 <img width="1910" height="1044" alt="image" src="https://github.com/user-attachments/assets/588f1e21-e2ed-4329-ba91-4a28b79a4afe" />
+<img width="1908" height="1042" alt="image" src="https://github.com/user-attachments/assets/e4262f45-85fb-427c-a3a2-3652f0ace0ea" />
+Exit
 <img width="1910" height="1044" alt="image" src="https://github.com/user-attachments/assets/d980ac78-9be7-4c87-a782-ea2dac62ed26" />
 <img width="1908" height="1030" alt="image" src="https://github.com/user-attachments/assets/39629bf5-fe59-4fce-800e-16edf85701ca" />
+Play
+<img width="1908" height="1042" alt="image" src="https://github.com/user-attachments/assets/6709d9c3-638a-41ae-8117-939e7477efa3" />
 <img width="1914" height="1034" alt="image" src="https://github.com/user-attachments/assets/a6acc21d-8cb1-4c88-a0ab-02e974947810" />
 <img width="1910" height="1034" alt="image" src="https://github.com/user-attachments/assets/288ee759-fb14-4d58-8c86-debc9b4bc89d" />
 <img width="1916" height="1030" alt="image" src="https://github.com/user-attachments/assets/4b2f919e-541e-4a95-9736-cbff0b0f0e9e" />
@@ -134,5 +139,6 @@ Unity Asset Store Things Used in the project:
 [Stylized Water Effect Pack](https://assetstore.unity.com/packages/vfx/particles/stylized-water-effect-pack-270114)
 [Weapons Pack](https://assetstore.unity.com/packages/3d/props/weapons/weapons-pack-free-259025)
 
+The Art was made by a friend of mine. 
 
 
