@@ -79,6 +79,7 @@ GameObject:
   - component: {fileID: 7577376791839023752}
   - component: {fileID: 3293749672951102392}
   - component: {fileID: 5209547399771529889}
+  - component: {fileID: 7801276498661234809}
   m_Layer: 2
   m_Name: Hider
   m_TagString: Untagged
@@ -202,6 +203,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99faa30de65eee148b1e774529c1ecac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  multiNetwork: {fileID: -4560322518152607110}
   camera: {fileID: 5102726385449736093}
   rb: {fileID: 8079462506376884852}
   animator: {fileID: 3683556508231774653}
@@ -226,6 +228,40 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b3669bdc2ff810741a270a5dfea73794, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::namespace_animclip_offset.anim_clip_offset
+--- !u!114 &7801276498661234809
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 763469212892424687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 817fe5016bd0a2a49a95b6eb338bb132, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: PurrNet.Runtime::PurrNet.NetworkTransform
+  _networkRules: {fileID: 0}
+  _visitiblityRules: {fileID: 0}
+  _isSetup: 0
+  _prefabId: -2147483648
+  _hasPrefabScope: 0
+  _prefabScope: 0
+  _componentIndex: -2147483648
+  _shouldBePooled: 0
+  _parent: {fileID: 0}
+  _invertedPathToNearestParent: 
+  _directChildren: []
+  _syncPosition: 2
+  _syncRotation: 2
+  _syncScale: 1
+  _syncParent: 1
+  _interpolateSettings: 255
+  _minBufferSize: 1
+  _maxBufferSize: 2
+  _characterControllerPatch: 0
+  _ownerAuth: 1
+  _interpolationTiming: 0
+  _adaptiveSynchronization: 2
 --- !u!1 &1389540717069805747
 GameObject:
   m_ObjectHideFlags: 0
@@ -275,7 +311,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &5040971917266195141
 Transform:
   m_ObjectHideFlags: 0
@@ -378,7 +414,7 @@ Transform:
   m_GameObject: {fileID: 1859058091167709893}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -0.5, z: 10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -511,7 +547,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::KeyMouse.MoHide.Hunter
   currentObject: {fileID: 6206856371226722957}
   Character: {fileID: 763469212892424687}
-  cameraHandler: {fileID: 0}
+  cameraHandler: {fileID: 882984342595229449}
   CameraTransform: {fileID: 5944057119890680830}
   CameraDistance: 2.4
   CameraHeight: 0
@@ -542,7 +578,8 @@ MonoBehaviour:
   _healthText: {fileID: 0}
   hidingCharacter: {fileID: 0}
   hunterScript: {fileID: 5532121145116264453}
-  cameraHandler: {fileID: 0}
+  playerScript: {fileID: 0}
+  cameraHandler: {fileID: 882984342595229449}
   cameraHolder: {fileID: 2334155298053384676}
   Playerbody: {fileID: 4268234322750975652}
   _isDead:
@@ -557,6 +594,11 @@ MonoBehaviour:
     _sendIntervalInSeconds: 0
   _controlsPopup: {fileID: 0}
   Popup_group: {fileID: 0}
+  _isHunter:
+    _value: 0
+    _ownerAuth: 0
+    _ownerOnly: 0
+    _sendIntervalInSeconds: 0
 --- !u!1 &2206836655995204872
 GameObject:
   m_ObjectHideFlags: 0
@@ -638,6 +680,11 @@ MonoBehaviour:
   cameraTransform: {fileID: 5102726385449736093}
   pivot: {fileID: 226212001136011100}
   CameraProperties: {fileID: 11400000, guid: d3e15bf0c6e009c40b1426bae3eb6bfe, type: 2}
+  IgnoreLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  hunterpivot: {fileID: 226212001136011100}
+  hunterCameraProperties: {fileID: 11400000, guid: d3e15bf0c6e009c40b1426bae3eb6bfe, type: 2}
 --- !u!1 &2410212152036473574
 GameObject:
   m_ObjectHideFlags: 0
@@ -655,7 +702,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2110153101689337011
 Transform:
   m_ObjectHideFlags: 0
@@ -1475,10 +1522,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bf71a16f94d22174b8770629faa40299, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponScript
-  damage: 20
+  damage: 25
   range: 100
   fireCooldown: 0.75
-  impactForce: 250
+  impactForce: 400
   flashPoint: {fileID: 7581809291046257567}
   shootflash: {fileID: 8585649807550039280, guid: 224c4574d4d272a4b92df19ede61b338, type: 3}
   fpsCam: {fileID: 7832543272040675009}

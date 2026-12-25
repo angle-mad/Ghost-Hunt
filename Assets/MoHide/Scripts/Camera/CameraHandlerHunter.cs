@@ -1,13 +1,11 @@
 ﻿using UnityEngine;
 
-public class CameraHandlerHunter : MonoBehaviour
+public class CameraHandlerHunter : CameraHandler
 {
-    public Transform Target;
-    [SerializeField] private Transform cameraTransform;
-    [SerializeField] private Transform pivot;
+    [SerializeField] private Transform hunterpivot;
 
     [Header("CameraProperties")]
-    public CameraProperties CameraProperties;
+    public CameraProperties hunterCameraProperties;
 
     [Header("Camera parameters")]
     private float _delta;
@@ -21,11 +19,11 @@ public class CameraHandlerHunter : MonoBehaviour
     private float _titleAngle;
 
     #region Assigning
-    public void SetPositionAgainstPlayer(float distanceToSide, float height, float distance)
+    public new void SetPositionAgainstPlayer(float distanceToSide, float height, float distance)
     {
-        CameraProperties.normalX = distanceToSide;
-        CameraProperties.normalY = height;
-        CameraProperties.normalZ = -distance;
+        hunterCameraProperties.normalX = distanceToSide;
+        hunterCameraProperties.normalY = height;
+        hunterCameraProperties.normalZ = -distance;
     }
     #endregion
 
@@ -50,12 +48,18 @@ public class CameraHandlerHunter : MonoBehaviour
 
     private void HandleRotation()
     {
-        _mouseX = Input.GetAxis("Mouse X");
-        _mouseY = Input.GetAxis("Mouse Y");
-        if (CameraProperties.turnSmooth > 0)
+        float mouseScale = 1f;
+#if UNITY_WEBGL && !UNITY_EDITOR
+        mouseScale = 0.35f;
+#endif
+
+        _mouseX = Mathf.Clamp(Input.GetAxis("Mouse X"), -4f, 4f) * mouseScale;
+        _mouseY = Mathf.Clamp(Input.GetAxis("Mouse Y"), -4f, 4f) * mouseScale;
+
+        if (hunterCameraProperties.turnSmooth > 0)
         {
-            _smoothX = Mathf.SmoothDamp(_smoothX, _mouseX, ref _smoothXVelocity, CameraProperties.turnSmooth);
-            _smoothY = Mathf.SmoothDamp(_smoothY, _mouseY, ref _smoothYVelocity, CameraProperties.turnSmooth);
+            _smoothX = Mathf.SmoothDamp(_smoothX, _mouseX, ref _smoothXVelocity, hunterCameraProperties.turnSmooth);
+            _smoothY = Mathf.SmoothDamp(_smoothY, _mouseY, ref _smoothYVelocity, hunterCameraProperties.turnSmooth);
         }
         else
         {
@@ -63,15 +67,14 @@ public class CameraHandlerHunter : MonoBehaviour
             _smoothY = _mouseY;
         }
 
-        _lookAngle += _smoothX * CameraProperties.X_rot_speed;
+        _lookAngle += _smoothX * hunterCameraProperties.X_rot_speed;
         Quaternion targetRot = Quaternion.Euler(0, _lookAngle, 0);
         transform.rotation = targetRot;
 
-        _titleAngle -= _smoothY * CameraProperties.Y_rot_speed;
-        _titleAngle = Mathf.Clamp(_titleAngle, CameraProperties.minAngle, CameraProperties.maxAngle);
-        pivot.localRotation = Quaternion.Euler(_titleAngle, 0, 0);
+        _titleAngle -= _smoothY * hunterCameraProperties.Y_rot_speed;
+        _titleAngle = Mathf.Clamp(_titleAngle, hunterCameraProperties.minAngle, hunterCameraProperties.maxAngle);
+        hunterpivot.localRotation = Quaternion.Euler(_titleAngle, 0, 0);
     }
 
     #endregion
-
 }

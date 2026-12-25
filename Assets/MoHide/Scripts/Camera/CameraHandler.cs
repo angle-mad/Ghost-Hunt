@@ -91,8 +91,14 @@ public class CameraHandler : MonoBehaviour
 
     private void HandleRotation()
     {
-        _mouseX = Input.GetAxis("Mouse X");
-        _mouseY = Input.GetAxis("Mouse Y");
+        float mouseScale = 1f;
+#if UNITY_WEBGL && !UNITY_EDITOR
+        mouseScale = 0.35f;
+#endif
+
+        _mouseX = Mathf.Clamp(Input.GetAxis("Mouse X"), -4f, 4f) * mouseScale;
+        _mouseY = Mathf.Clamp(Input.GetAxis("Mouse Y"), -4f, 4f) * mouseScale;
+
         if (CameraProperties.turnSmooth > 0)
         {
             _smoothX = Mathf.SmoothDamp(_smoothX, _mouseX, ref _smoothXVelocity, CameraProperties.turnSmooth);
@@ -114,5 +120,4 @@ public class CameraHandler : MonoBehaviour
     }
 
     #endregion
-
 }

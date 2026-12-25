@@ -256,6 +256,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 2444796464779540402, guid: 4766550e28c801b4d9cb0fda074d9ea8, type: 3}
   m_PrefabInstance: {fileID: 1463414817}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &397915249 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 882984342595229449, guid: baab0c876bfd71d4abfea65608d33c75, type: 3}
+  m_PrefabInstance: {fileID: 754406742}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2faa9d717c7f7d498e9812a50c9a066, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraHandlerHunter
 --- !u!1 &560831249
 GameObject:
   m_ObjectHideFlags: 0
@@ -838,9 +849,9 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -4560322518152607110, guid: baab0c876bfd71d4abfea65608d33c75, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
+      propertyPath: cameraHandler
+      value: 
+      objectReference: {fileID: 397915249}
     - target: {fileID: 1859058091167709893, guid: baab0c876bfd71d4abfea65608d33c75, type: 3}
       propertyPath: m_Name
       value: Hunter

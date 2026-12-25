@@ -4,7 +4,7 @@ using UnityEngine;
 public class WeaponScript : MonoBehaviour
 {
 
-    public float damage = 20f;
+    public float damage = 25f;
     public float range = 100f;
     public float fireCooldown = 4f; 
     public float impactForce = 30f;
@@ -34,14 +34,15 @@ public class WeaponScript : MonoBehaviour
     private void FireWeapon()
     {
         GameObject shootGO = Instantiate(shootflash, flashPoint.position, flashPoint.rotation, flashPoint);
+        
         Destroy(shootGO, 2f);
 
         RaycastHit hit;
         if(Physics.Raycast(fpsCam.transform.position, fpsCam.transform.forward, out hit, range))
         {
-            Debug.Log("hi");
+            Debug.Log("hit");
 
-            TestNetworkX target = hit.collider.GetComponentInParent<TestNetworkX>();
+            MultiplayerNetwork target = hit.collider.GetComponentInParent<MultiplayerNetwork>();
             if (target != null)
             {
                 target.TakeDamage(Mathf.RoundToInt(damage));
@@ -51,8 +52,19 @@ public class WeaponScript : MonoBehaviour
             {
                 hit.rigidbody.AddForce(-hit.normal * impactForce);
             }
-
             GameObject impactGO = Instantiate(impact_effect, hit.point, Quaternion.LookRotation(hit.normal));
+
+            if (target != null)
+            {
+                ParticleSystem[] particles = impactGO.GetComponentsInChildren<ParticleSystem>();
+
+                foreach (ParticleSystem particle in particles)
+                {
+                    var main = particle.main;
+                    main.startColor = Color.red;
+                }
+            }
+
             Destroy(impactGO, 2f);
 
         }

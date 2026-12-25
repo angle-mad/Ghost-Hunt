@@ -8,6 +8,7 @@ public class MultiplayerNetwork : NetworkIdentity
     [SerializeField] private TMP_Text _healthText;
     [SerializeField] private HidingCharacter hidingCharacter;
     [SerializeField] private Hunter hunterScript;
+    [SerializeField] private Player playerScript;
     [SerializeField] private CameraHandler cameraHandler;
     [SerializeField] private GameObject cameraHolder;
     [SerializeField] private GameObject Playerbody;
@@ -16,10 +17,20 @@ public class MultiplayerNetwork : NetworkIdentity
     [SerializeField] private SyncVar<int> _health = new(100);
     [SerializeField] private GameObject _controlsPopup;
     [SerializeField] private CanvasGroup Popup_group;
+    [SerializeField] private SyncVar<bool> _isHunter = new(false);
+
+
+
+
 
     protected override void OnSpawned()
     {
         base.OnSpawned();
+
+        if (isServer && isOwner)
+        {
+            _isHunter.value = true;
+        }
 
         _health.onChanged += OnChanged;
         OnChanged(_health.value);
@@ -32,6 +43,9 @@ public class MultiplayerNetwork : NetworkIdentity
 
         if (hunterScript != null)
             hunterScript.enabled = isOwner && !_isDead.value;
+
+        if (playerScript != null)
+            playerScript.enabled = isOwner && !_isDead.value;
 
         if (cameraHandler != null)
             cameraHandler.enabled = isOwner;
@@ -80,18 +94,28 @@ public class MultiplayerNetwork : NetworkIdentity
 
     private void OnDeadChanged(bool dead)
     {
-        if (Playerbody != null)
-            Playerbody.SetActive(!dead);
+        if (!dead) return;
+
+        Debug.Log("Player died. Disabling player and disguise.");
 
         if (hidingCharacter != null)
-            hidingCharacter.enabled = isOwner && !dead;
+            hidingCharacter.HideOnDeathObserversRpc();
+
+        if (Playerbody != null)
+            Playerbody.SetActive(false);
+
+        if (hidingCharacter != null)
+            hidingCharacter.enabled = false;
 
         if (hunterScript != null)
-            hunterScript.enabled = isOwner && !dead;
+            hunterScript.enabled = false;
+
+        if (playerScript != null)
+            playerScript.enabled = false;
     }
 
     [ServerRpc(requireOwnership: false)]
-    public void TakeDamage(int damage = 20)
+    public void TakeDamage(int damage = 25)
     {
         if (_isDead.value)
             return;

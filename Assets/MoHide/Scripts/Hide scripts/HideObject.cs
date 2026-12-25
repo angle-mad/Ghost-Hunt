@@ -1,12 +1,11 @@
-﻿using System.Collections.Generic;
+﻿using PurrNet;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.EventSystems;
 
 namespace KeyMouse.MoHide
 {
     [RequireComponent(typeof(Rigidbody))]
-    public class HideObject : MonoBehaviour
+    public class HideObject : NetworkBehaviour
     {
         private Rigidbody _rigidbody;
 
@@ -19,10 +18,10 @@ namespace KeyMouse.MoHide
         public float CameraSideDistance = 0.75f;
 
         [Header("Characteristics")]
-        [SerializeField] private float speed = 1500;
+        [SerializeField] private float speed = 7f;
         [SerializeField] private float rotationSpeed = 50;
         [SerializeField] private float rotationDamping = 0.1f;
-        [SerializeField] private float jumpForce = 500;
+        [SerializeField] private float jumpForce = 5f;
         private KeyCode _freezeRotationKey = KeyCode.F;
 
         [Header("Effects")]
@@ -32,25 +31,25 @@ namespace KeyMouse.MoHide
         [SerializeField] private UnityEvent OnTransform;
 
         [Header("Private data")]
+        public bool IsPlayerDisguise { get; set; }
         private bool _isActivated;
         private bool _onGround;
-
-        #region Initializing
+        private bool _isLocalOwner;
 
         private void Start()
         {
-           _rigidbody = GetComponent<Rigidbody>();
-           _rigidbody.constraints |= RigidbodyConstraints.FreezeRotation;
-
+            _rigidbody = GetComponent<Rigidbody>();
+            _rigidbody.constraints |= RigidbodyConstraints.FreezeRotation;
         }
 
-        public void InitializeHideObject(Transform cameraTransform, KeyCode freezeRotationKey)
+        public void InitializeHideObject(Transform cameraTransform, KeyCode freezeRotationKey, bool isLocalOwner = true)
         {
             OnTransform?.Invoke();
             Activate();
 
             CameraTransform = cameraTransform;
             _freezeRotationKey = freezeRotationKey;
+            _isLocalOwner = isLocalOwner;
 
             DestroySelectEffect();
         }
@@ -60,64 +59,48 @@ namespace KeyMouse.MoHide
             _isActivated = true;
         }
 
-        #endregion
-
-        #region Performing
         private void FixedUpdate()
         {
-            if (!_isActivated) return;
+            if (!_isActivated || !_isLocalOwner || CameraTransform == null || _rigidbody == null) return;
 
-            // Movement
             float verticalAxis = Input.GetAxis("Vertical");
             float horizontalAxis = Input.GetAxis("Horizontal");
-            Vector3 forwardLook = new Vector3(CameraTransform.forward.x, 0, CameraTransform.forward.z);
+            Vector3 forwardLook = new Vector3(CameraTransform.forward.x, 0, CameraTransform.forward.z).normalized;
             Vector3 moveDirection = forwardLook * verticalAxis + CameraTransform.right * horizontalAxis;
 
-            Movement(moveDirection, verticalAxis, horizontalAxis);
+            Movement(moveDirection);
         }
 
         private void Update()
         {
-            if (!_isActivated) return;
+            if (!_isActivated || !_isLocalOwner || _rigidbody == null) return;
 
-            // Check if the object can jump
-            if (_onGround)
-            {
-                if (Input.GetKeyDown(KeyCode.Space))
-                    Jump();
-            }
+            if (_onGround && Input.GetKeyDown(KeyCode.Space))
+                Jump();
 
-            // Freeze rotation
             if (Input.GetKeyDown(_freezeRotationKey))
                 FreezeRotation();
         }
-        #endregion
 
-        #region Movement
-        private void Movement(Vector3 moveDir, float vertical, float horizontal)
+        private void Movement(Vector3 moveDir)
         {
             Vector3 velocityDir = moveDir * speed;
-
             velocityDir.y = _rigidbody.linearVelocity.y;
             _rigidbody.linearVelocity = velocityDir;
         }
-
 
         private void Jump() => _rigidbody.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
 
         private void FreezeRotation() => _rigidbody.freezeRotation = !_rigidbody.freezeRotation;
 
-        #endregion
-
         #region Selection effect
         public void SpawnSelectEffect(Material selectionMaterial)
         {
-            if (selectionMaterial == null) return;
+            if (IsPlayerDisguise || selectionMaterial == null) return;
 
-            MeshFilter[] meshFilters = FindObjectsMeshes();
-            
+            MeshFilter[] meshFilters = transform.GetComponentsInChildren<MeshFilter>();
             if (_selectEffect == null && meshFilters.Length > 0)
-            {                
+            {
                 GameObject selectionEffectObject = CreatPropMeshRenderer(meshFilters, selectionMaterial);
                 selectionEffectObject.transform.SetParent(transform);
                 _selectEffect = selectionEffectObject;
@@ -127,7 +110,7 @@ namespace KeyMouse.MoHide
         public void DestroySelectEffect()
         {
             if (_selectEffect != null)
-                DestroyImmediate(_selectEffect);
+                Destroy(_selectEffect);
         }
 
         private GameObject CreatPropMeshRenderer(MeshFilter[] propMeshes, Material selectionMaterial)
@@ -154,23 +137,11 @@ namespace KeyMouse.MoHide
 
             return selectionContainerObject;
         }
-
-        private MeshFilter[] FindObjectsMeshes()
-        {
-            MeshFilter[] meshfilters;
-
-            meshfilters = transform.GetComponentsInChildren<MeshFilter>();
-
-            return meshfilters;
-        }
-
         #endregion
 
         #region Collision detection
         private void OnCollisionStay(Collision collision) => _onGround = true;
-
         private void OnCollisionExit(Collision collision) => _onGround = false;
         #endregion
     }
-
 }

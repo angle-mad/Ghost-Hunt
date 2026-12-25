@@ -3,6 +3,8 @@ using KeyMouse.MoHide;
 
 public class Player : MonoBehaviour
 {
+    [SerializeField] private MultiplayerNetwork multiNetwork;
+
     [SerializeField] private new Transform camera;
 
     [Header("Player components")]
@@ -30,10 +32,20 @@ public class Player : MonoBehaviour
     private const string MOVE_AMOUNT_ANIMATION_VARIABLE = "Move amount";
     private const string JUMP_ANIMATION_VARIABLE = "Jump";
 
+    private bool IsLocalOwner => multiNetwork == null || multiNetwork.isOwner;
+
+    private void Awake()
+    {
+        if (multiNetwork == null)
+            multiNetwork = GetComponentInParent<MultiplayerNetwork>();
+    }
+
     #region Performing
 
     private void FixedUpdate()
     {
+        if (!IsLocalOwner) return;
+
         float vertical = Input.GetAxis("Vertical");
         float horizontal = Input.GetAxis("Horizontal");
 
@@ -53,7 +65,9 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
+        if (!IsLocalOwner) return;
         Jump();
+        CheckIfDead();
     }
 
     #endregion
@@ -95,26 +109,12 @@ public class Player : MonoBehaviour
 
     public void CheckIfDead()
     {
-        if (Health <= 0)
+        Debug.Log("CheckIfDead called. Health: " + Health);
+
+        if (Health <= 0 && hidingCharacter != null)
         {
-            // Disable player
-            hidingCharacter.currentObject.gameObject.SetActive(false);
-
-            // Disable transformation
-            hidingCharacter.BlockTransformation = true;
-
-            // Play audio clip
-            PlayerAudioSource.clip = DeathClip;
-            PlayerAudioSource.Play();
-
-            // Instantiate particle death effect
-            Destroy(Instantiate(DeathEffect, hidingCharacter.currentObject.transform.position, Quaternion.Euler(-90, 0, 0)), 2);
-
-            // Set time to sloaw down
-            Time.timeScale = DeathTimeScaler;
-
-            // Disable this script
-            this.enabled = false;
+            Debug.Log("Player is dead. Sending HideOnDeath RPC.");
+            hidingCharacter.HideOnDeathServerRpc();
         }
     }
 
