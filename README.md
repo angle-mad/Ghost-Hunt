@@ -29,15 +29,15 @@ Play
 <img width="1912" height="1026" alt="image" src="https://github.com/user-attachments/assets/6142bdab-6fae-49be-b150-f511a01f3481" />
 <img width="1912" height="1036" alt="image" src="https://github.com/user-attachments/assets/ab470a13-5ac3-4538-a165-87f4d445840a" />
 <img width="1906" height="1038" alt="image" src="https://github.com/user-attachments/assets/209c3858-6723-4e72-918c-7fbb5beafa9d" />
-<img width="1906" height="1038" alt="image" src="https://github.com/user-attachments/assets/e4093743-576c-48b6-b762-e1433644433b" />
 Log Out
+<img width="1906" height="1038" alt="image" src="https://github.com/user-attachments/assets/e4093743-576c-48b6-b762-e1433644433b" />
 <img width="1898" height="1022" alt="image" src="https://github.com/user-attachments/assets/18b2dc33-37d6-4989-a554-c021428ae28b" />
-<img width="1912" height="1034" alt="image" src="https://github.com/user-attachments/assets/7194bd0a-dde7-4f3d-9542-0fb7c93a696d" />
 Quit back to Main Menu
-add image of quit arrow
+<img width="1912" height="1034" alt="image" src="https://github.com/user-attachments/assets/7194bd0a-dde7-4f3d-9542-0fb7c93a696d" />
+<img width="1912" height="1034" alt="758363259-7194bd0a-dde7-4f3d-9542-0fb7c93a696d" src="https://github.com/user-attachments/assets/5deb877d-362a-4559-8b4b-0aa400aceaa7"/>
 <img width="1908" height="1026" alt="image" src="https://github.com/user-attachments/assets/6ef6000c-f985-45cd-a2f1-4f3c6d1e584e" />
-<img width="1900" height="1044" alt="image" src="https://github.com/user-attachments/assets/fbbdf8f0-dc5c-4c89-9e70-bc8c0507fd5d" />
 matchmake, copy code and quit lobby.
+<img width="1900" height="1044" alt="image" src="https://github.com/user-attachments/assets/fbbdf8f0-dc5c-4c89-9e70-bc8c0507fd5d" />
 <img width="1900" height="1044" alt="image" src="https://github.com/user-attachments/assets/a4104f7f-51de-4bd8-8083-610d26474a69" />
 <img width="1912" height="1032" alt="image" src="https://github.com/user-attachments/assets/d1209cca-20ea-420c-9f01-d26d6301f1e1" />
 <img width="1912" height="1034" alt="image" src="https://github.com/user-attachments/assets/a8962139-47b7-4c2d-a924-780d79d2c23b" />
@@ -61,64 +61,66 @@ Join Lobby with Code
 <img width="1912" height="1028" alt="image" src="https://github.com/user-attachments/assets/15a89216-1cab-4e2c-8ce1-ea252e614d15" />
 <img width="1906" height="1024" alt="image" src="https://github.com/user-attachments/assets/72a66af4-aadd-46be-8272-3588460aa5c5" />
 <img width="1906" height="1024" alt="image" src="https://github.com/user-attachments/assets/ee3ff1f0-24d3-4faf-b8fa-f0e1de91d391" />
-Search For Lobby
 <img width="1918" height="1036" alt="image" src="https://github.com/user-attachments/assets/cfd5c667-46e5-4220-9a6c-5e1a78097f4d" />
+Search For Lobby
 <img width="1908" height="1030" alt="image" src="https://github.com/user-attachments/assets/6ac2403e-bb8d-4f0d-b70d-bff3106d1358" />
-Exit Lobby Search
 <img width="1908" height="1030" alt="image" src="https://github.com/user-attachments/assets/7ef365cb-ee92-4e2c-a917-0e84305be457" />
 <img width="1912" height="1032" alt="image" src="https://github.com/user-attachments/assets/dff07229-8aa1-4257-a186-57f5ab07e1f9" />
+Exit Lobby Search
 <img width="1912" height="1032" alt="image" src="https://github.com/user-attachments/assets/22b7f889-b7da-4dcf-8170-e8b7afa39616" />
-Refresh Lobbies
 <img width="1910" height="1030" alt="image" src="https://github.com/user-attachments/assets/5554cf7d-bfdf-4ff2-9422-5767c863e7d0" />
 <img width="1910" height="1026" alt="image" src="https://github.com/user-attachments/assets/84c5686a-c5ce-486f-bf23-fdabeb8a6381" />
+Refresh Lobbies
 <img width="1910" height="1024" alt="image" src="https://github.com/user-attachments/assets/6c51e943-c560-4e3b-ae08-71bb8e1cf54d" />
-Join from Lobby Search
 <img width="1910" height="1024" alt="image" src="https://github.com/user-attachments/assets/74b5bf52-911c-41fe-ba25-f9caf1bdfd1a" />
 <img width="1912" height="1026" alt="image" src="https://github.com/user-attachments/assets/5ad51bbd-b8b5-4f7d-84a4-259ddf9e9398" />
+Join from Lobby Search
 <img width="1914" height="1024" alt="image" src="https://github.com/user-attachments/assets/2a39be18-2fce-4958-ab44-c46314a79b66" />
-Comment from Lobby
 <img width="1914" height="1024" alt="image" src="https://github.com/user-attachments/assets/58f1accc-34f9-42ab-95ff-677998d613e1" />
 <img width="1910" height="1024" alt="image" src="https://github.com/user-attachments/assets/760c0bf5-13f0-4e32-a0ad-758f9fb037ff" />
+Comment from Lobby
 <img width="1902" height="1034" alt="image" src="https://github.com/user-attachments/assets/64d7b0ed-3e49-44bc-aab2-40c8a38ff7da" />
 <img width="1902" height="1034" alt="image" src="https://github.com/user-attachments/assets/cb053399-7785-43f5-91ba-c3f8615e50e2" />
-Ready Button/Join Game
 <img width="1914" height="1028" alt="image" src="https://github.com/user-attachments/assets/5cfbe8d7-6dce-4ab5-bf26-5d95b931fbc9" />
 <img width="1914" height="1028" alt="image" src="https://github.com/user-attachments/assets/b7bffa0d-2fc4-4afd-8a42-09aee8cda707" />
 <img width="1914" height="1030" alt="image" src="https://github.com/user-attachments/assets/2e5c1dcd-22b0-4136-a721-904f3d8088f5" />
+Ready Button/Join Game
 <img width="1914" height="1030" alt="image" src="https://github.com/user-attachments/assets/3d337fa2-6418-4348-9cd2-bf4181eacd6d" />
 <img width="1914" height="1034" alt="image" src="https://github.com/user-attachments/assets/7d8f9157-d1aa-41ba-83db-4d406ad45f75" />
-Close the Controls Popup(specifically you need to press your escape key until your mouse shows up on screen and close the popup by pressing the X)
 <img width="1914" height="1038" alt="image" src="https://github.com/user-attachments/assets/70e54ff2-d021-4a21-84bc-385f21cf670c" />
 <img width="1910" height="1040" alt="image" src="https://github.com/user-attachments/assets/b4c9cec1-aa9a-4bae-ad6c-f4718eaec84f" />
+Close the Controls Popup(specifically you need to press your escape key until your mouse shows up on screen and close the popup by pressing the X
 <img width="1912" height="1046" alt="image" src="https://github.com/user-attachments/assets/2cff8695-f814-426c-ab38-55e939a56a6f" />
-Hider Spawn
 <img width="1924" height="1038" alt="image" src="https://github.com/user-attachments/assets/2d2ed76e-a221-4850-99bd-f421986f1ee7" />
-Hunter Spawn
 <img width="1924" height="1038" alt="image" src="https://github.com/user-attachments/assets/855d15f8-9017-4836-aab0-b1103689ef9c" />
-
+Hider Spawn
 <img width="1914" height="1034" alt="image" src="https://github.com/user-attachments/assets/3b6a984b-ec7b-468c-8dea-675866da0d90" />
+Hunter Spawn
 <img width="1916" height="1040" alt="image" src="https://github.com/user-attachments/assets/3ae1d7d6-fd70-4604-9a64-3f37160b91d8" />
-<img width="1912" height="1030" alt="image" src="https://github.com/user-attachments/assets/a19c2f67-f03e-47a9-a473-1c6a18550251" />
-<img width="1918" height="1024" alt="image" src="https://github.com/user-attachments/assets/a0857f8c-cf79-4d4c-94b7-99046adf16f4" />
-<img width="1914" height="1028" alt="image" src="https://github.com/user-attachments/assets/258067b7-34cc-4613-af97-d400019f0ff5" />
 
-
-
-https://github.com/user-attachments/assets/5cb5c01f-6c04-427b-91b3-3a39e2c0e4d4
-
+dead when ghost
 <img width="1912" height="1034" alt="image" src="https://github.com/user-attachments/assets/ecb65686-9197-4bf3-aa95-f70b7c8a9561" />
-<img width="1908" height="1040" alt="image" src="https://github.com/user-attachments/assets/94857a39-0b10-4dd8-b03e-8072f7463b7b" />
 dead when object
+<img width="1908" height="1040" alt="image" src="https://github.com/user-attachments/assets/94857a39-0b10-4dd8-b03e-8072f7463b7b" />
 
-https://github.com/user-attachments/assets/81963439-8ef2-4d3a-9c55-d8cd0bd13447
+
+move mouse
+https://github.com/user-attachments/assets/5a5e147d-db4a-4768-af4a-12202b105bfb
+
+shoot push
+https://github.com/user-attachments/assets/57cd35cd-a3ac-4d4e-bf6b-3c83ae4a42c9
 
 
 https://github.com/user-attachments/assets/e055de92-efea-408d-b5bd-04af5df8647c
 
 
+https://github.com/user-attachments/assets/5cb5c01f-6c04-427b-91b3-3a39e2c0e4d4
 
-https://github.com/user-attachments/assets/57cd35cd-a3ac-4d4e-bf6b-3c83ae4a42c9
+hider
 
+https://github.com/user-attachments/assets/c009f5c8-226f-497c-94c6-9158500511bb
+
+https://github.com/user-attachments/assets/6efb0818-33ef-4856-a463-480456aaa5c3
 
 
 https://github.com/user-attachments/assets/6ed29742-2de0-4c48-b24f-a6c906451a1b
@@ -138,15 +140,15 @@ https://github.com/user-attachments/assets/8d7a999f-b95a-48d4-8e8b-542683c62217
 
 
 
-https://github.com/user-attachments/assets/6efb0818-33ef-4856-a463-480456aaa5c3
 
 
 
-https://github.com/user-attachments/assets/c009f5c8-226f-497c-94c6-9158500511bb
 
+Extras
 
+Smoke Barrier
 
-https://github.com/user-attachments/assets/5a5e147d-db4a-4768-af4a-12202b105bfb
+https://github.com/user-attachments/assets/81963439-8ef2-4d3a-9c55-d8cd0bd13447
 
 Unity Asset Store Things Used in the project:
 [Dark Ghosts](https://assetstore.unity.com/packages/3d/characters/dark-ghosts-free-350600)
@@ -155,5 +157,7 @@ Unity Asset Store Things Used in the project:
 [Weapons Pack](https://assetstore.unity.com/packages/3d/props/weapons/weapons-pack-free-259025)
 
 The Art was made by a friend of mine. 
+
+Used PurrNet for multiplayer and its addons for the setup.
 
 
